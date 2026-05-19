@@ -1,0 +1,5 @@
+name=Shreyash Patil,email=shreyash@example.com,phone=9876543210
+name=Rizwan Shaikh,email=rizwan@example.com,phone=9123456780
+name=Dipali Sodmise,email=dipa@example.com,phone=9988776655
+name=Namita Mali,email=namita@example.com,phone=9090909090
+name=Divya Patil,email=divya@example.com,phone=9112233445
